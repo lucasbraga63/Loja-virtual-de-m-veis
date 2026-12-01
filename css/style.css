@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Marcellus+SC&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Marcellus+SC&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --texto-fundo-escuro: #F3F1EF;
+    --texto-fundo-branco: #164600;
+    --fonte-titulos: 'Marcellus SC', serif;
+    --fonte-textoNormal: 'Noto Sans', sans-serif;
+}
+
+.capa {
+    width: 100%;
+    height: 800px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.capa picture {
+    width: 100%;
+    height: 100%;
+}
+
+.capa picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.capa .cabecalho {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    z-index: 1000;
+    text-align: center;
+}
+
+.capa .cabecalho h1{
+    font-family: var(--fonte-titulos);
+    color: var(--texto-fundo-escuro);
+}
+
+.capa .cabecalho p, a{
+    font-size: 14px;
+    font-family: var(--fonte-textoNormal);
+    color: var(--texto-fundo-escuro);
+}
+
+@media (max-width: 768px) {
+    .capa {
+        height: 700px;
+    }
+
+    .capa .cabecalho h1 {
+        font-size: 30px;
+    }
+}

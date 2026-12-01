@@ -1,0 +1,141 @@
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    min-height: 60px;
+    z-index: 1000;
+    background: transparent;
+}
+
+header .logo {
+    width: 30%;
+    justify-content: flex-start;
+    padding: 10px;
+    height: 100%;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding: 10px;
+}
+
+header .logo img {
+    width: 100px;
+}
+
+header .logo h1 {
+    font-family: var(--fonte-titulos);
+    color: var(--texto-fundo-escuro);
+    font-size: 35px;
+}
+
+header .controles {
+    width: 30%;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 10px;
+}
+
+header .controles .input {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid var(--texto-fundo-escuro);
+}
+
+header .controles .input input {
+    flex: 1;
+    border: none;
+    padding: 5px;
+    outline: none;
+    background: transparent;
+    color: var(--texto-fundo-escuro);
+    font-size: 15px;
+}
+
+header .controles .input input::placeholder {
+    color: var(--texto-fundo-escuro);
+}
+
+header .controles .input img {
+    width: 20px;
+    object-fit: cover;
+}
+
+header .controles .botoes {
+    width: 30%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+header .controles .botoes button {
+    background: transparent;
+    border: none;
+    justify-content: center;
+    align-items: center;
+}
+
+header .controles .botoes button img {
+    width: 25px;
+}
+
+@media (max-width: 768px) {
+    header {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        min-height: 90px;
+        padding: 0 15px;
+        gap: 10px;
+        background-color: #D5CFCA;
+    }
+
+    header .logo {
+        width: auto;
+        justify-content: flex-start;
+        padding: 5px;
+        gap: 8px;
+        flex-shrink: 0;
+    }
+
+    header .logo img {
+        width: 30px
+    }
+
+    header .logo h1 {
+        font-size: 17px;
+
+    }
+
+    header .controles {
+        width: auto;
+        flex: 0;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        padding: 5px;
+    }
+
+    header .controles .input {
+        display: none;
+    }
+
+    header .controles .botoes {
+        width: auto;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    header .controles .botoes button img {
+        width: 22px;
+    }
+}
