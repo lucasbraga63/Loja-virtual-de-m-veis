@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Marcellus+SC&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Marcellus+SC&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --texto-fundo-escuro: #F3F1EF;
+    --texto-fundo-branco: #164600;
+    --fonte-titulos: 'Marcellus SC', serif;
+    --fonte-texto-normal: 'Noto Sans', sans-serif;
+    --fundo-card: #ffffff;
+}
+
+#control {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    top: 0;
+}
+
+#control .input {
+    width: 30%;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid var(--texto-fundo-branco);
+    border-radius: 10px;
+    padding: 5px;
+}
+
+#control .input input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    padding: px;
+    outline: none;
+    background: transparent;
+    color: var(--texto-fundo-branco);
+    font-family: var(--fonte-texto-normal);
+    font-size: 15px;
+}
+
+#control .input input::placeholder {
+    color: var(--texto-fundo-branco);
+}
+
+#control .input img {
+    width: 20px;
+    height: 20px;
+}
+
+#control .botoes {
+    display: flex;
+    width: 20%;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+#control .botoes button {
+    width: 50%;
+    border-radius: 7px;
+    border: none;
+    height: 40px;
+    background-color: #164600;
+    font-family: var(--fonte-texto-normal);
+    color: var(--texto-fundo-escuro);
+    cursor: pointer;
+}
+
+#catalogo h1 {
+    font-family: var(--fonte-titulos);
+    color: var(--texto-fundo-branco);
+    font-size: 27px;
+    text-align: center;
+}
+
+#produtos {
+    width: 90%;
+    padding: 20px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+.cardProduto {
+    width: 100%;
+    background-color: var();
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.083);
+}
+
+.cardProduto .imagem {
+    width: 100%;
+    height: 220px;
+}
+
+.cardProduto .imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cardProduto .informacoes {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.cardProduto .informacoes h2 {
+    font-family: var(--fonte-titulos);
+    color: var(--texto-fundo-branco);
+    font-size: 22px;
+    margin: 0;
+}
+
+.cardProduto .informacoes span {
+    font-family: var(--fonte-texto-normal);
+    color: var(--texto-fundo-branco);
+    font-size: 15px;
+}
+
+.cardProduto .botao {
+    padding: 0 15px 15px;
+}
+
+.cardProduto .botao button {
+    width: 100%;
+    height: 30px;
+    background-color: var(--texto-fundo-branco);
+    color: var(--texto-fundo-escuro);
+    font-family: var(--fonte-texto-normal);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

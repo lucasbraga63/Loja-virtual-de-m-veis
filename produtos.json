@@ -1,0 +1,402 @@
+[
+    {
+        "nome": "Cadeira de Jantar Estofada",
+        "categoria": "Cadeiras",
+        "descricao": "Cadeira com assento e encosto estofados em linho, pernas em madeira maciça, acabamento natural.",
+        "quantidade": 40,
+        "preco": 329.90,
+        "imagem": "imagensProdutos/produto1.webp"
+    },
+    {
+        "nome": "Cadeira Eames Branca",
+        "categoria": "Cadeiras",
+        "descricao": "Cadeira em polipropileno branco com pés palito em madeira, design clássico e leve.",
+        "quantidade": 36,
+        "preco": 219.90,
+        "imagem": "imagensProdutos/produto2.webp"
+    },
+    {
+        "nome": "Cadeira de Escritório Ergonômica",
+        "categoria": "Cadeiras",
+        "descricao": "Cadeira com encosto em tela mesh, ajuste de altura, apoio lombar e rodízios giratórios.",
+        "quantidade": 25,
+        "preco": 699.90,
+        "imagem": "imagensProdutos/produto3.webp"
+    },
+    {
+        "nome": "Cadeira Gamer Reclinável",
+        "categoria": "Cadeiras",
+        "descricao": "Cadeira gamer com reclinação de 180 graus, apoio de braços ajustáveis e almofadas lombar e cervical.",
+        "quantidade": 12,
+        "preco": 1190.00,
+        "imagem": "imagensProdutos/produto4.webp"
+    },
+    {
+        "nome": "Banqueta Alta Estofada",
+        "categoria": "Cadeiras",
+        "descricao": "Banqueta alta com assento estofado e estrutura em aço, altura de 65 cm, ideal para bancadas.",
+        "quantidade": 24,
+        "preco": 249.90,
+        "imagem": "imagensProdutos/produto5.webp"
+    },
+    {
+        "nome": "Cadeira de Balanço",
+        "categoria": "Cadeiras",
+        "descricao": "Cadeira de balanço em madeira com assento e encosto trançados em palhinha.",
+        "quantidade": 7,
+        "preco": 749.00,
+        "imagem": "imagensProdutos/produto6.webp"
+    },
+    {
+        "nome": "Cadeira Infantil de Madeira",
+        "categoria": "Cadeiras",
+        "descricao": "Cadeira infantil em madeira maciça com acabamento colorido e bordas arredondadas.",
+        "quantidade": 20,
+        "preco": 159.90,
+        "imagem": "imagensProdutos/produto7.webp"
+    },
+    {
+        "nome": "Cadeira Acapulco para Varanda",
+        "categoria": "Cadeiras",
+        "descricao": "Cadeira estilo Acapulco com estrutura em aço e fios trançados resistentes ao sol e à chuva.",
+        "quantidade": 18,
+        "preco": 389.00,
+        "imagem": "imagensProdutos/produto8.jpg"
+    },
+    {
+        "nome": "Guarda-Roupa 6 Portas",
+        "categoria": "Armários",
+        "descricao": "Guarda-roupa de 6 portas, 4 gavetas e espelho, em MDF com acabamento amadeirado.",
+        "quantidade": 5,
+        "preco": 1799.00,
+        "imagem": "imagensProdutos/produto9.jpg"
+    },
+    {
+        "nome": "Guarda-Roupa 3 Portas de Correr",
+        "categoria": "Armários",
+        "descricao": "Guarda-roupa com 3 portas de correr, 2 gavetas e cabideiro, economiza espaço no quarto.",
+        "quantidade": 8,
+        "preco": 1399.00,
+        "imagem": "imagensProdutos/produto10.jpg"
+    },
+    {
+        "nome": "Guarda-Roupa Infantil 2 Portas",
+        "categoria": "Armários",
+        "descricao": "Guarda-roupa infantil com 2 portas e 1 gaveta, bordas arredondadas e acabamento branco.",
+        "quantidade": 10,
+        "preco": 649.90,
+        "imagem": "imagensProdutos/produto11.webp"
+    },
+    {
+        "nome": "Cômoda 5 Gavetas",
+        "categoria": "Armários",
+        "descricao": "Cômoda com 5 gavetas com corrediças metálicas e puxadores embutidos, acabamento amadeirado.",
+        "quantidade": 12,
+        "preco": 699.90,
+        "imagem": "imagensProdutos/produto12.jpg"
+    },
+    {
+        "nome": "Sapateira 12 Pares",
+        "categoria": "Armários",
+        "descricao": "Sapateira com 3 portas basculantes, comporta até 12 pares de sapatos, acabamento branco.",
+        "quantidade": 15,
+        "preco": 329.90,
+        "imagem": "imagensProdutos/produto13.jpg"
+    },
+    {
+        "nome": "Armário de Cozinha Aéreo 2 Portas",
+        "categoria": "Armários",
+        "descricao": "Armário aéreo de 80 cm com 2 portas e prateleira interna, acabamento cinza.",
+        "quantidade": 16,
+        "preco": 329.00,
+        "imagem": "imagensProdutos/produto14.jpg"
+    },
+    {
+        "nome": "Armário Multiuso 2 Portas",
+        "categoria": "Armários",
+        "descricao": "Armário multiuso com 2 portas e 4 prateleiras internas, ideal para lavanderia ou despensa.",
+        "quantidade": 14,
+        "preco": 399.90,
+        "imagem": "imagensProdutos/produto15.webp"
+    },
+    {
+        "nome": "Cristaleira 2 Portas de Vidro",
+        "categoria": "Armários",
+        "descricao": "Cristaleira com portas de vidro, prateleiras internas e gavetas inferiores para louças e taças.",
+        "quantidade": 4,
+        "preco": 1390.00,
+        "imagem": "imagensProdutos/produto16.webp"
+    },
+    {
+        "nome": "Mesa de Jantar 6 Lugares",
+        "categoria": "Mesas",
+        "descricao": "Mesa retangular de 1,80 m em madeira maciça com tampo de vidro temperado de 8 mm.",
+        "quantidade": 6,
+        "preco": 2190.00,
+        "imagem": "imagensProdutos/produto17.jpg"
+    },
+    {
+        "nome": "Mesa de Jantar Redonda 4 Lugares",
+        "categoria": "Mesas",
+        "descricao": "Mesa redonda de 1,10 m com tampo em MDF amadeirado e base central em metal.",
+        "quantidade": 9,
+        "preco": 1290.00,
+        "imagem": "imagensProdutos/produto18.webp"
+    },
+    {
+        "nome": "Mesa de Centro Retangular",
+        "categoria": "Mesas",
+        "descricao": "Mesa de centro com tampo de vidro e estrutura em metal dourado, 90 x 50 cm.",
+        "quantidade": 14,
+        "preco": 599.90,
+        "imagem": "imagensProdutos/produto19.webp"
+    },
+    {
+        "nome": "Mesa Lateral Redonda",
+        "categoria": "Mesas",
+        "descricao": "Mesa lateral com tampo em MDF e base em metal preto, 45 cm de diâmetro.",
+        "quantidade": 20,
+        "preco": 249.00,
+        "imagem": "imagensProdutos/produto20.webp"
+    },
+    {
+        "nome": "Escrivaninha com Gavetas",
+        "categoria": "Mesas",
+        "descricao": "Escrivaninha de 1,20 m com 2 gavetas e passagem de fios, ideal para home office.",
+        "quantidade": 14,
+        "preco": 549.90,
+        "imagem": "imagensProdutos/produto21.jpg"
+    },
+    {
+        "nome": "Mesa para Computador em L",
+        "categoria": "Mesas",
+        "descricao": "Mesa de canto em L com prateleira para teclado e suporte para CPU, acabamento preto e carvalho.",
+        "quantidade": 9,
+        "preco": 699.00,
+        "imagem": "imagensProdutos/produto22.webp"
+    },
+    {
+        "nome": "Mesa Dobrável Multiuso",
+        "categoria": "Mesas",
+        "descricao": "Mesa dobrável de 1,20 m em MDF com estrutura em aço, fácil de guardar.",
+        "quantidade": 20,
+        "preco": 349.90,
+        "imagem": "imagensProdutos/produto23.jpg"
+    },
+    {
+        "nome": "Criado-Mudo 2 Gavetas",
+        "categoria": "Mesas",
+        "descricao": "Mesa de cabeceira com 2 gavetas e pés palito em madeira, acabamento amadeirado.",
+        "quantidade": 22,
+        "preco": 249.90,
+        "imagem": "imagensProdutos/produto24.jpg"
+    },
+    {
+        "nome": "Sofá 3 Lugares Retrátil",
+        "categoria": "Sofás",
+        "descricao": "Sofá retrátil e reclinável de 3 lugares em tecido suede, com estrutura em madeira de eucalipto e espuma de alta densidade.",
+        "quantidade": 8,
+        "preco": 2499.90,
+        "imagem": "imagensProdutos/produto25.jpg"
+    },
+    {
+        "nome": "Sofá 2 Lugares Compacto",
+        "categoria": "Sofás",
+        "descricao": "Sofá de 2 lugares em linho, ideal para apartamentos, com pés palito em madeira maciça.",
+        "quantidade": 12,
+        "preco": 1599.90,
+        "imagem": "imagensProdutos/produto26.jpg"
+    },
+    {
+        "nome": "Sofá de Canto 5 Lugares",
+        "categoria": "Sofás",
+        "descricao": "Sofá de canto em L com chaise, tecido bouclé e assento removível para fácil limpeza.",
+        "quantidade": 4,
+        "preco": 3899.00,
+        "imagem": "imagensProdutos/produto27.jpg"
+    },
+    {
+        "nome": "Sofá-Cama Casal",
+        "categoria": "Sofás",
+        "descricao": "Sofá-cama de casal com mecanismo de abertura simples, revestido em suede, vira cama em segundos.",
+        "quantidade": 6,
+        "preco": 2190.00,
+        "imagem": "imagensProdutos/produto28.jpg"
+    },
+    {
+        "nome": "Poltrona Decorativa Giratória",
+        "categoria": "Sofás",
+        "descricao": "Poltrona com base giratória em metal preto e revestimento em veludo, encosto curvo e confortável.",
+        "quantidade": 15,
+        "preco": 899.90,
+        "imagem": "imagensProdutos/produto29.webp"
+    },
+    {
+        "nome": "Poltrona Reclinável com Massagem",
+        "categoria": "Sofás",
+        "descricao": "Poltrona reclinável com função de massagem, apoio de pés retrátil e revestimento em courino.",
+        "quantidade": 5,
+        "preco": 1899.00,
+        "imagem": "imagensProdutos/produto30.jpg"
+    },
+    {
+        "nome": "Puff Redondo Estofado",
+        "categoria": "Sofás",
+        "descricao": "Puff redondo de 40 cm em tecido suede com enchimento firme, versátil para sala e quarto.",
+        "quantidade": 30,
+        "preco": 189.90,
+        "imagem": "imagensProdutos/produto31.webp"
+    },
+    {
+        "nome": "Lustre Pendente Cúpula Preta",
+        "categoria": "Iluminações",
+        "descricao": "Pendente com cúpula em metal preto fosco, soquete E27, ideal para mesas de jantar e balcões.",
+        "quantidade": 25,
+        "preco": 189.90,
+        "imagem": "imagensProdutos/produto32.webp"
+    },
+    {
+        "nome": "Pendente Aramado Dourado",
+        "categoria": "Iluminações",
+        "descricao": "Pendente geométrico em arame dourado, 35 cm de diâmetro, soquete E27, estilo moderno.",
+        "quantidade": 18,
+        "preco": 229.90,
+        "imagem": "imagensProdutos/produto33.webp"
+    },
+    {
+        "nome": "Lustre de Cristal 6 Braços",
+        "categoria": "Iluminações",
+        "descricao": "Lustre clássico com pingentes de cristal acrílico e 6 braços, para salas amplas.",
+        "quantidade": 5,
+        "preco": 1290.00,
+        "imagem": "imagensProdutos/produto34.webp"
+    },
+    {
+        "nome": "Luminária de Piso Arco",
+        "categoria": "Iluminações",
+        "descricao": "Luminária de piso em arco com base de mármore sintético e cúpula em tecido, altura de 1,80 m.",
+        "quantidade": 10,
+        "preco": 459.90,
+        "imagem": "imagensProdutos/produto35.webp"
+    },
+    {
+        "nome": "Abajur de Mesa Linho",
+        "categoria": "Iluminações",
+        "descricao": "Abajur com base em cerâmica e cúpula de linho, ideal para criado-mudo e aparadores.",
+        "quantidade": 30,
+        "preco": 139.90,
+        "imagem": "imagensProdutos/produto36.webp"
+    },
+    {
+        "nome": "Plafon LED Quadrado 36W",
+        "categoria": "Iluminações",
+        "descricao": "Plafon de sobrepor em LED com 36W, luz branca neutra, 40 x 40 cm, bivolt.",
+        "quantidade": 40,
+        "preco": 119.90,
+        "imagem": "imagensProdutos/produto37.jpg"
+    },
+    {
+        "nome": "Arandela de Parede Externa",
+        "categoria": "Iluminações",
+        "descricao": "Arandela em alumínio preto com proteção IP65, indicada para fachadas, varandas e áreas externas.",
+        "quantidade": 22,
+        "preco": 79.90,
+        "imagem": "imagensProdutos/produto38.jpg"
+    },
+    {
+        "nome": "Spot Trilho Eletrificado",
+        "categoria": "Iluminações",
+        "descricao": "Trilho eletrificado de 1 m com 3 spots direcionáveis, soquete GU10, acabamento preto.",
+        "quantidade": 16,
+        "preco": 259.00,
+        "imagem": "imagensProdutos/produto39.jpg"
+    },
+    {
+        "nome": "Cama Box Casal com Baú",
+        "categoria": "Camas",
+        "descricao": "Cama box casal padrão com base baú, colchão não incluso, revestida em tecido suede.",
+        "quantidade": 9,
+        "preco": 1190.00,
+        "imagem": "imagensProdutos/produto40.jpg"
+    },
+    {
+        "nome": "Cama Box Queen Size",
+        "categoria": "Camas",
+        "descricao": "Cama box queen size com base reforçada e revestimento em courino, 1,58 x 1,98 m.",
+        "quantidade": 7,
+        "preco": 1490.00,
+        "imagem": "imagensProdutos/produto41.jpg"
+    },
+    {
+        "nome": "Cama de Solteiro com Gavetas",
+        "categoria": "Camas",
+        "descricao": "Cama de solteiro em MDF com duas gavetas embutidas na lateral, acabamento branco.",
+        "quantidade": 16,
+        "preco": 679.90,
+        "imagem": "imagensProdutos/produto42.jpg"
+    },
+    {
+        "nome": "Cama Casal em Madeira Maciça",
+        "categoria": "Camas",
+        "descricao": "Cama de casal em madeira maciça com cabeceira trabalhada e pés robustos.",
+        "quantidade": 5,
+        "preco": 1899.00,
+        "imagem": "imagensProdutos/produto43.jpg"
+    },
+    {
+        "nome": "Beliche com Escada",
+        "categoria": "Camas",
+        "descricao": "Beliche de solteiro em madeira maciça com escada lateral e grades de proteção.",
+        "quantidade": 6,
+        "preco": 1390.00,
+        "imagem": "imagensProdutos/produto44.webp"
+    },
+    {
+        "nome": "Rack para TV até 65 Polegadas",
+        "categoria": "Estantes e Racks",
+        "descricao": "Rack com 2 portas e nichos abertos, acabamento amadeirado, suporta TVs de até 65 polegadas.",
+        "quantidade": 10,
+        "preco": 849.90,
+        "imagem": "imagensProdutos/produto45.webp"
+    },
+    {
+        "nome": "Painel para TV com Prateleiras",
+        "categoria": "Estantes e Racks",
+        "descricao": "Painel de 1,80 m com nichos, prateleiras e espaço para passagem de fios, para TVs até 60 polegadas.",
+        "quantidade": 7,
+        "preco": 1099.00,
+        "imagem": "imagensProdutos/produto46.jpg"
+    },
+    {
+        "nome": "Estante Livreiro 5 Prateleiras",
+        "categoria": "Estantes e Racks",
+        "descricao": "Estante vertical em MDF com 5 prateleiras, acabamento carvalho, 1,80 m de altura.",
+        "quantidade": 13,
+        "preco": 459.90,
+        "imagem": "imagensProdutos/produto47.jpg"
+    },
+    {
+        "nome": "Estante Industrial Metal e Madeira",
+        "categoria": "Estantes e Racks",
+        "descricao": "Estante com estrutura em ferro preto e prateleiras em madeira de reflorestamento, 4 níveis.",
+        "quantidade": 8,
+        "preco": 679.90,
+        "imagem": "imagensProdutos/produto48.jpg"
+    },
+    {
+        "nome": "Aparador com 2 Portas",
+        "categoria": "Estantes e Racks",
+        "descricao": "Aparador de 1,20 m com duas portas e gaveta central, pés palito, ideal para sala e hall.",
+        "quantidade": 11,
+        "preco": 729.90,
+        "imagem": "imagensProdutos/produto49.webp"
+    },
+    {
+        "nome": "Buffet para Sala de Jantar",
+        "categoria": "Estantes e Racks",
+        "descricao": "Buffet de 1,60 m com 3 portas, 2 gavetas e tampo em vidro, acabamento off white.",
+        "quantidade": 5,
+        "preco": 1590.00,
+        "imagem": "imagensProdutos/produto50.webp"
+    }
+]

@@ -26,7 +26,7 @@ main {
     gap: 50px;
 }
 
-section {
+#vitrine {
     width: 90%;
     margin: 0 auto;
     gap: 30px;
@@ -35,13 +35,13 @@ section {
     justify-content: flex-start;
 }
 
-section h1 {
+#vitrine h1 {
     color: var(--texto-fundo-branco);
     font-family: var(--fonte-titulos);
     font-size: 27px;
 }
 
-section .produtos {
+#vitrine .produtos {
     width: 100%;
     display: grid;
     grid-auto-flow: column;
@@ -63,7 +63,7 @@ section .produtos {
     border-radius: 100%;
 }
 
-section .produtos div {
+#vitrine .produtos div {
     background-color: #ffffff;
     padding: 10px;
     height: 150px;
@@ -74,9 +74,92 @@ section .produtos div {
     align-items: center;
 }
 
-section .produtos img {
+#vitrine .produtos img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     display: block;
+}
+
+#CapasJuntas {
+    width: 100%;
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+    align-items: center;
+}
+
+#CapasJuntas h1 {
+    text-align: center;
+    color: var(--texto-fundo-branco);
+    font-family: var(--fonte-titulos);
+    font-size: 27px;
+}
+
+#CapasJuntas .containerCapas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 100%;
+    max-width: 800px;
+}
+
+#CapasJuntas .capa {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+}
+
+#CapasJuntas .capa img:hover {
+    scale: 1.2;
+}
+
+#CapasJuntas .capa img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: 0.5s;
+}
+
+#CapasJuntas .capa h2 {
+    position: absolute;
+    z-index: 2;
+    text-align: center;
+    font-family: var(--fonte-titulos);
+    color: var(--texto-fundo-escuro);
+    font-size: 25px;
+}
+
+.botao {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.botao a {
+    text-align: center;
+    width: 20%;
+    background-color: #164600;
+    border-radius: 5px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-family: var(--fonte-texto-normal);
+    color: var(--texto-fundo-escuro);
+    transition: 0.5s;
+}
+
+.botao a:hover {
+    background-color: #1b5501;
+}
+
+@media (max-width: 600px) {
+    #CapasJuntas .containerCapas {
+        grid-template-columns: 1fr;
+    }
 }

@@ -63,21 +63,18 @@ header .controles .input input {
 
 header .controles .input input::placeholder {
     color: var(--texto-fundo-escuro);
-    opacity: 0.85;
 }
 
 header .controles .input img {
     width: 20px;
     height: 20px;
-    object-fit: contain;
-    flex-shrink: 0;
 }
 
 header .controles .botoes {
     display: flex;
     align-items: center;
     gap: 16px;
-    flex-shrink: 0;
+    
 }
 
 header .controles .botoes button {
@@ -92,8 +89,6 @@ header .controles .botoes button {
 header .controles .botoes button img {
     width: 25px;
     height: 25px;
-    object-fit: contain;
-    display: block;
 }
 
 @media (max-width: 768px) {
