@@ -42,13 +42,31 @@ function ExibirProdutos(listaProdutos = produtos) {
     });
 }
 
+const inputBusca = document.getElementById('produtoBuscado');
+let tempo = 400;
+let timerBusca;
+
+inputBusca.addEventListener('input', () => {
+    clearTimeout(timerBusca);
+
+    timerBusca = setTimeout(() => {
+        buscarProdutos();
+    }, tempo);
+});
 
 function buscarProdutos() {
-    const inputBusca = document.getElementById('produtoBuscado')
+    const termo = inputBusca.value.trim().toLowerCase();
+    if (!termo) {
 
-    const produtosBuscados = produtos.filter(produto => produto.nome.toLowerCase().includes(inputBusca.value.toLowerCase()))
-    
-    ExibirProdutos(produtosBuscados)
+        ExibirProdutos(produtos);
+        return;
+    }
+
+    const produtosBuscados = produtos.filter(produto =>
+        produto.nome.toLowerCase().includes(termo)
+    );
+
+    ExibirProdutos(produtosBuscados);
 }
 
-carregarTudo()
+carregarTudo();
