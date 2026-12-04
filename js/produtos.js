@@ -15,9 +15,6 @@ async function carregarTudo() {
     ExibirProdutos(produtosAleatorios)
 }
 
-
-
-
 function ExibirProdutos(listaProdutos = produtos) {
 
     containerProdutos.innerHTML = '';
